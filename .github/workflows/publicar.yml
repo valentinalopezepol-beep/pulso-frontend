@@ -17,6 +17,7 @@ run-name: publicar ${{ inputs.version || github.ref_name }}
 on:
   push:
     tags: ["v*"]                           # 1. ¿Qué etiquetas deben publicar? (pista: todas las que empiezan por v)
+    #Alternativa: si quieres publicar cualquier etiqueta, usa ["*"].
   workflow_dispatch:
     inputs:
       version:
