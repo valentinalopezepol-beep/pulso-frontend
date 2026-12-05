@@ -59,6 +59,7 @@ jobs:
       - name: Armar el sitio con la configuración de producción
         env:
           API_URL: ${{ vars.API_URL }}          # 3. ¿Qué variable del repositorio trae la dirección del backend?
+          #Agregar tag
           EQUIPO: ${{ vars.EQUIPO }}
         run: |
           mkdir _sitio
